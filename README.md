@@ -1,1 +1,69 @@
-# ai4-supply-chain
+# AI4 Supply Chain
+
+AI4 Supply Chain is a research workspace for studying how visible shocks,
+technology shifts, policy changes, and business events propagate through
+economic networks.
+
+The core question is simple:
+
+> When one event happens, where does its influence travel next, and what new
+> business or investment opportunities can emerge from that propagation?
+
+The project is motivated by patterns such as AI demand expanding beyond model
+builders into power generation, grid equipment, data centers, cooling,
+semiconductors, construction, and regional infrastructure. Similar propagation
+can happen at national scale, industry scale, and company scale.
+
+## Research Purpose
+
+This repository is designed to build a repeatable research system for:
+
+- Mapping event-driven impact propagation across supply chains, capital flows,
+  infrastructure, regulation, labor, and trade.
+- Identifying second-order and third-order beneficiaries, bottlenecks, and risk
+  exposures after a major event.
+- Comparing propagation across national, sector, company, and asset levels.
+- Turning observed propagation patterns into structured opportunity theses for
+  business development, strategy, and investment research.
+- Recording evidence and post-event outcomes so the framework improves over
+  time.
+
+The repository is for research and decision support. It should not present
+outputs as financial advice, trade recommendations, or certainty claims.
+
+## Operating Model
+
+The research loop is:
+
+1. Define an event.
+2. Map the affected economic network.
+3. Trace first-order, second-order, and delayed effects.
+4. Collect observable signals.
+5. Score the strength, timing, and monetization path of each propagated effect.
+6. Write opportunity theses.
+7. Revisit outcomes and update the framework.
+
+The working assumption is that major opportunities often appear away from the
+headline event. The research task is to find the adjacent systems that must
+expand, adapt, substitute, or absorb pressure when the event changes incentives.
+
+## Repository Structure
+
+- `docs/research-plan.md` describes the execution plan and milestones.
+- `docs/research-framework.md` defines the analytical framework.
+- `templates/event-brief.md` provides a reusable format for studying one event.
+- `templates/opportunity-thesis.md` provides a reusable format for turning
+  propagation findings into a thesis.
+
+## Initial Research Themes
+
+- AI compute demand and the energy, grid, cooling, data center, and equipment
+  supply chains.
+- Industrial policy and reshoring effects across strategic materials,
+  manufacturing capacity, logistics, and workforce constraints.
+- Geopolitical or regulatory shocks and their effects on trade routes,
+  substitute suppliers, compliance tools, and insurance or financing.
+- Climate adaptation and its effects on infrastructure, agriculture, water,
+  insurance, construction, and municipal finance.
+- Platform or technology shifts and their effects on suppliers, complements,
+  distribution channels, and labor markets.
