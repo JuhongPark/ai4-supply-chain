@@ -42,6 +42,14 @@ collection.
 | [ISO 31000 risk management guidelines](https://www.iso.org/standard/65694.html) | Keep risk identification, analysis, treatment, monitoring, and communication separate. | Risk process discipline. | Research governance and review loops. |
 | [NIST Cybersecurity Supply Chain Risk Management](https://csrc.nist.gov/Projects/cyber-supply-chain-risk-management) | Track digital, software, infrastructure, vendor, and third-party dependency risk. | Critical dependency and supplier-risk framing. | Cyber-to-physical and operational technology cases. |
 
+## Valuation And Opportunity Discipline
+
+| Source | Use | Best signal type | Cases |
+| --- | --- | --- | --- |
+| [CFA Institute equity valuation process](https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/equity-valuation-applications-and-processes) | Separate asset value estimation from broad narrative formation. | Valuation process and investment-decision discipline. | Public-market opportunity conversion. |
+| [CFA Institute equity valuation concepts](https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2025/equity-valuation-concepts-basic-tools) | Compare fundamental value with market price rather than assuming a real-world trend is underpriced. | Fundamental analysis and price comparison. | Public-market opportunity conversion. |
+| [NYU Stern note on price and value](https://www.stern.nyu.edu/experience-stern/news/prof-aswath-damodaran-explains-the-difference-between-the-price-and-value-of-a-stock) | Keep price, value, narrative, and cash-flow expectations separate. | Valuation framing. | Overshoot and mispricing checks. |
+
 ## Method And Network Data
 
 | Source | Use | Best signal type | Cases |

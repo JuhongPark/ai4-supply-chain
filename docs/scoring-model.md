@@ -14,6 +14,8 @@ An event or thesis should not advance if it fails any of these gates.
 | Network path | The affected system can be traced through suppliers, customers, infrastructure, policy, capital, or geography. | Keep as direct-impact note only. |
 | Observable signal | At least one public or collectible signal can confirm or weaken the path. | Do not score as an opportunity. |
 | Spender or beneficiary | The thesis identifies who must spend, adapt, substitute, insure, or capture demand. | Rewrite the thesis. |
+| Economic translation | The bottleneck can be linked to revenue, margin, cash flow, asset value, risk reduction, or strategic optionality. | Keep as risk map, not opportunity thesis. |
+| Price or entry discipline | The thesis checks whether the asset price, competitive entry, or customer adoption window already reflects the story. | Keep as watchlist until entry conditions improve. |
 | Falsification | The thesis names a signal that would disprove or weaken it. | Rewrite before further work. |
 
 ## Event Propagation Score
@@ -50,6 +52,9 @@ Score only after the stage gates are passed.
 | --- | --- |
 | Buyer urgency | Who must act because waiting is costly? |
 | Monetization path | Does the path lead to revenue, margin, asset value, risk reduction, financing demand, or strategic optionality? |
+| Earnings or unit-economics translation | Which revenue, margin, cash-flow, cost, utilization, or unit-economics line changes? |
+| Price and expectations | Is the opportunity already reflected in asset prices, consensus expectations, customer budgets, or competitive entry? |
+| Overshoot and reversion risk | Could price, margins, spreads, or demand normalize faster than the thesis assumes? |
 | Evidence quality | Is evidence official, operational, market-based, or independently corroborated? |
 | Timing | Is the opportunity actionable before consensus is fully priced or crowded? |
 | Competitive crowding | Is the market still open enough for a differentiated actor? |
@@ -62,6 +67,21 @@ Score only after the stage gates are passed.
 Use the same 1 to 5 scale. Competitive crowding, policy risk, capital
 intensity, and downside definition should be scored high only when risk is
 manageable.
+
+## Bottleneck To Opportunity Add-On
+
+Use this add-on when a bottleneck is real but the opportunity is uncertain.
+
+| Dimension | 1 | 3 | 5 |
+| --- | --- | --- | --- |
+| Capture ability | No clear actor captures value. | Several actors may capture value. | Specific actor owns scarce capacity, contract access, data, or customer relationship. |
+| Duration | Days or weeks. | Several quarters. | Multi-year or recurring constraint. |
+| Pricing discipline | Story is crowded or valuation has no anchor. | Partly priced. | Evidence appears stronger than current pricing or entry competition. |
+| Reversion visibility | No normalization signal. | Some reversal indicators. | Clear thresholds for spread, utilization, backlog, capacity, policy, or demand reversal. |
+| Business urgency | Customer can wait. | Customer has moderate pain. | Waiting creates shutdown, compliance, margin, or customer-loss risk. |
+
+This add-on prevents a real bottleneck from becoming an automatic buy, build, or
+acquire decision.
 
 ## Evidence Quality Tiers
 
@@ -85,7 +105,11 @@ Low quality:
 Every scored case should produce:
 
 - One event propagation score.
+- One opportunity conversion score when the case is being used for investment
+  or business opportunity work.
 - One paragraph explaining the binding constraint.
+- One paragraph explaining how the bottleneck translates into economics.
+- One paragraph explaining what may already be priced, crowded, or overbuilt.
 - Three to five signals to monitor.
 - One falsification condition.
 - A recommendation: proceed, watch, rewrite, or archive.

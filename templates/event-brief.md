@@ -53,6 +53,9 @@ What constraint, incentive, demand pattern, or risk changed?
 - Opportunity:
 - Beneficiary or pressure point:
 - Monetization path:
+- Economic translation:
+- What may already be priced or crowded:
+- Overshoot or reversion risk:
 - Evidence needed next:
 
 ## Next Research Steps

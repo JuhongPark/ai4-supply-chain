@@ -61,6 +61,38 @@ Why should this opportunity emerge?
 How can the opportunity turn into revenue, margin, asset value, risk reduction,
 or strategic optionality?
 
+## Economic Translation
+
+- Revenue line affected:
+- Margin or spread affected:
+- Cost or working-capital impact:
+- Utilization, backlog, or contract impact:
+- One-time versus recurring effect:
+
+## Price, Expectations, And Crowding
+
+- What is already priced in:
+- Consensus or market expectation:
+- Valuation or entry-point concern:
+- Competitive crowding:
+- Why the opportunity may still be attractive:
+
+## Overshoot And Reversion
+
+- What could be overshooting:
+- Normalization signal:
+- Capacity or substitution response:
+- Policy or customer response:
+- Review trigger:
+
+## Business Opportunity Fit
+
+- Customer urgency:
+- Budget owner:
+- Procurement path:
+- Delivery feasibility:
+- Repeatability beyond the current shock:
+
 ## Risks
 
 - Execution risk:
@@ -68,6 +100,8 @@ or strategic optionality?
 - Policy risk:
 - Timing risk:
 - Competitive risk:
+- Price or valuation risk:
+- Reversion risk:
 
 ## Falsification Signals
 

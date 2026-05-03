@@ -11,7 +11,7 @@ absorb the pressure, some pass it onward, and some monetize the adjustment.
 The basic chain is:
 
 ```text
-event -> pressure -> propagation path -> affected actor -> observable signal -> opportunity thesis
+event -> pressure -> propagation path -> affected actor -> observable signal -> opportunity conversion -> opportunity thesis
 ```
 
 ## Event Types
@@ -127,6 +127,18 @@ A propagated effect is more interesting when:
 - The effect is observable before consensus forms.
 - The monetization path is direct.
 - The risk can be monitored with clear signals.
+
+Before a propagated effect becomes an investment or business opportunity, add a
+conversion check:
+
+- Which actor captures the economics?
+- Does the bottleneck change revenue, margin, utilization, cash flow, cost,
+  risk reduction, or strategic optionality?
+- Is the opportunity already priced, crowded, or overbuilt?
+- Could the price, spread, or demand overshoot and then normalize?
+- Is there a defined entry trigger, review trigger, and exit or stop condition?
+- For business opportunities, is there a customer with urgent pain, budget,
+  procurement ability, and willingness to pay before the bottleneck fades?
 
 ## Output Standard
 

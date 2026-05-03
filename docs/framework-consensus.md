@@ -119,7 +119,7 @@ The opportunity should be a concrete business surface:
 Use this six-step chain as the default working frame:
 
 ```text
-event -> binding constraint -> network path -> observable signals -> adaptation or spending -> opportunity
+event -> binding constraint -> network path -> observable signals -> adaptation or spending -> opportunity conversion
 ```
 
 Event:
@@ -149,11 +149,19 @@ Opportunity:
 - The service, asset, capability, product, or strategic position that may gain
   value because of that adaptation.
 
+Opportunity conversion:
+
+- Whether the pressure actually translates into economics, and whether the
+  opportunity is still attractive after price, crowding, timing, and execution
+  risk are considered.
+
 ## Guardrails
 
 - Treat frameworks as checklists, not verdict machines.
 - Keep multiple competing propagation paths alive until evidence rules them out.
 - Separate evidence of propagation from evidence of monetization.
+- Separate evidence of monetization from evidence that the price or entry point
+  is still attractive.
 - Prefer falsifiable signals over elegant narratives.
 - Backtest old cases using the information that was visible at the time.
 - Record false positives and update the taxonomy.
@@ -219,7 +227,10 @@ Opportunity surface:
 The important conclusion is cautious: Korean refinery complexity can matter, but
 only if the product spread, crude availability, utilization, logistics, and
 export-market need all line up. The framework should force that check before
-turning the narrative into a thesis.
+turning the narrative into a thesis. Even then, the direct refiner equity may
+not be the best opportunity if the market has already priced the margin
+expansion. The better opportunity may sit in data, trading, insurance, LNG
+contract flexibility, route planning, or equipment that helps customers adapt.
 
 ## Source Anchors
 
