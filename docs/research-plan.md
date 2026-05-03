@@ -8,6 +8,14 @@ propagation and opportunity discovery.
 Study how a single event changes incentives, constraints, demand, supply,
 capital allocation, and policy behavior across connected systems.
 
+The first research question is methodological:
+
+- Can event-driven propagation be studied in a systematic, repeatable way?
+- Can the system identify useful second-order effects before they become
+  obvious consensus?
+- Can repeated historical cases show that the approach is meaningful enough to
+  justify deeper research?
+
 The practical output is a set of evidence-backed opportunity theses that show:
 
 - What changed.
@@ -51,6 +59,8 @@ Deliverables:
 - Opportunity thesis template.
 - Evidence quality rubric.
 - Initial list of data sources.
+- Method-validation criteria.
+- Retrospective case catalog.
 
 Key decisions:
 
@@ -171,6 +181,8 @@ Review cadence:
 ## Near-Term Backlog
 
 - Add the first event brief for AI compute demand.
+- Expand the case catalog to at least 30 historical and current examples.
+- Select 10 cases for retrospective backtesting.
 - Build a propagation graph data format.
 - Create a small source registry for recurring evidence.
 - Define an opportunity scoring table.

@@ -20,6 +20,8 @@ This repository is designed to build a repeatable research system for:
 
 - Mapping event-driven impact propagation across supply chains, capital flows,
   infrastructure, regulation, labor, and trade.
+- Testing whether that propagation can be studied systematically rather than
+  only described after the fact.
 - Identifying second-order and third-order beneficiaries, bottlenecks, and risk
   exposures after a major event.
 - Comparing propagation across national, sector, company, and asset levels.
@@ -51,6 +53,10 @@ expand, adapt, substitute, or absorb pressure when the event changes incentives.
 
 - `docs/research-plan.md` describes the execution plan and milestones.
 - `docs/research-framework.md` defines the analytical framework.
+- `docs/method-validation.md` defines how to test whether the approach is
+  meaningful.
+- `docs/case-catalog.md` collects repeated examples of event-driven
+  propagation.
 - `templates/event-brief.md` provides a reusable format for studying one event.
 - `templates/opportunity-thesis.md` provides a reusable format for turning
   propagation findings into a thesis.
