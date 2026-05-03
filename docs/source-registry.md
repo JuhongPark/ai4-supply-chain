@@ -34,6 +34,14 @@ collection.
 | [Wood Mackenzie LNG outlook reports](https://www.woodmac.com/store/outlook/lng-outlook/) | Track LNG fundamentals, shipping, supply, demand, and disruptive trends. | LNG market research. | Hormuz and Northeast Asia LNG. |
 | [S&P Global LNG near-term outlook](https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/03/middle-east-war-disrupts-global-lng-near-term-outlook) | Track LNG chokepoint disruption and regional price response. | Near-term LNG balance and regional spreads. | Hormuz and LNG disruption. |
 
+## Framework Standards
+
+| Source | Use | Best signal type | Cases |
+| --- | --- | --- | --- |
+| [ASCM SCOR Digital Standard](https://www.ascm.org/corporate-solutions/standards-tools/scor-ds/open-access-guidance/) | Map supply-chain processes, metrics, and operational handoff points. | Process structure and operating metrics. | General framework and case templates. |
+| [ISO 31000 risk management guidelines](https://www.iso.org/standard/65694.html) | Keep risk identification, analysis, treatment, monitoring, and communication separate. | Risk process discipline. | Research governance and review loops. |
+| [NIST Cybersecurity Supply Chain Risk Management](https://csrc.nist.gov/Projects/cyber-supply-chain-risk-management) | Track digital, software, infrastructure, vendor, and third-party dependency risk. | Critical dependency and supplier-risk framing. | Cyber-to-physical and operational technology cases. |
+
 ## Method And Network Data
 
 | Source | Use | Best signal type | Cases |
@@ -43,6 +51,8 @@ collection.
 | [OECD Inter-Country Input-Output tables](https://www.oecd.org/sti/ind/inter-country-input-output-tables.htm) | Map cross-border production and trade dependencies. | Country-industry exposure. | Global value chain shocks. |
 | [OECD shocks and global value chains](https://www.oecd.org/en/publications/shocks-risks-and-global-value-chains_cc5f63d4-en.html) | Study resilience and exposure in global value chains. | Policy and structural risk. | COVID, trade, localization. |
 | [NBER networks and the macroeconomy](https://www.nber.org/books-and-chapters/nber-macroeconomics-annual-2015-volume-30/networks-and-macroeconomy-empirical-exploration) | Ground production-network propagation. | Academic mechanism evidence. | Cross-sector shock propagation. |
+| [Network origins of aggregate fluctuations](https://www.econometricsociety.org/publications/econometrica/2012/09/01/network-origins-aggregate-fluctuations) | Ground the idea that network position can amplify aggregate shocks. | Academic mechanism evidence. | Central suppliers, bottlenecks, systemic nodes. |
+| [Firm-level shock propagation study](https://www.nature.com/articles/s41893-019-0351-x) | Study direct and indirect firm-level propagation after natural disasters. | Peer-reviewed propagation evidence. | Disaster and supplier-customer networks. |
 | [QJE Great East Japan Earthquake study](https://academic.oup.com/qje/article/136/2/1255/6030033) | Validate firm-level supply-chain propagation. | Peer-reviewed outcome evidence. | Disaster and supplier-customer networks. |
 
 ## Technology, Energy, And Critical Minerals

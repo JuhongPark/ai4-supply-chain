@@ -53,6 +53,8 @@ expand, adapt, substitute, or absorb pressure when the event changes incentives.
 
 - `docs/research-plan.md` describes the execution plan and milestones.
 - `docs/research-framework.md` defines the analytical framework.
+- `docs/framework-consensus.md` summarizes the accepted framework stack and
+  the flexible working frame.
 - `docs/method-validation.md` defines how to test whether the approach is
   meaningful.
 - `docs/case-catalog.md` collects repeated examples of event-driven
