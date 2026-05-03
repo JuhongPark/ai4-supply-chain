@@ -57,6 +57,12 @@ expand, adapt, substitute, or absorb pressure when the event changes incentives.
   meaningful.
 - `docs/case-catalog.md` collects repeated examples of event-driven
   propagation.
+- `docs/validation-round-1.md` records the first validation pass across
+  selected cases.
+- `docs/scoring-model.md` defines the scoring model for events and opportunity
+  theses.
+- `docs/source-registry.md` lists recurring source families for evidence
+  collection.
 - `templates/event-brief.md` provides a reusable format for studying one event.
 - `templates/opportunity-thesis.md` provides a reusable format for turning
   propagation findings into a thesis.

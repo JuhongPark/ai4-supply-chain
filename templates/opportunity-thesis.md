@@ -20,6 +20,13 @@ One-line thesis:
 
 Why should this opportunity emerge?
 
+## Binding Constraint
+
+- Constraint:
+- Who must spend, adapt, substitute, or insure:
+- Who owns the scarce capacity or can remove the bottleneck:
+- Why the constraint is durable enough to matter:
+
 ## Beneficiaries Or Pressure Points
 
 - Actor:

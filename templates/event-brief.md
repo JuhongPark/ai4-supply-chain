@@ -16,6 +16,13 @@ What happened?
 
 What constraint, incentive, demand pattern, or risk changed?
 
+## Binding Constraint
+
+- What becomes scarce, expensive, delayed, regulated, or newly required:
+- Constraint type:
+- Actor forced to spend or adapt:
+- Actor that owns scarce capacity or can remove the bottleneck:
+
 ## First-Order Effects
 
 - Affected actor:

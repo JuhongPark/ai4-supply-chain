@@ -157,6 +157,16 @@ Review cadence:
 - Monthly opportunity thesis review.
 - Quarterly framework review.
 
+## Completed Research Outputs
+
+- Defined the research purpose, framework, and operating loop.
+- Built a method-validation document grounded in input-output analysis, global
+  value chain analysis, production networks, event studies, and signal tracking.
+- Built a 30-plus case catalog across technology, policy, disaster,
+  geopolitical, infrastructure, consumer, climate, and cyber shocks.
+- Completed the first validation round across selected cases.
+- Added a reusable scoring model and source registry.
+
 ## First Three Research Tracks
 
 1. AI compute demand propagation.
@@ -181,10 +191,7 @@ Review cadence:
 ## Near-Term Backlog
 
 - Add the first event brief for AI compute demand.
-- Expand the case catalog to at least 30 historical and current examples.
 - Select 10 cases for retrospective backtesting.
 - Build a propagation graph data format.
-- Create a small source registry for recurring evidence.
-- Define an opportunity scoring table.
 - Create a monthly review note template.
 - Convert one research track into a published case study.
