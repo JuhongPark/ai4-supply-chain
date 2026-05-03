@@ -63,6 +63,8 @@ expand, adapt, substitute, or absorb pressure when the event changes incentives.
   theses.
 - `docs/source-registry.md` lists recurring source families for evidence
   collection.
+- `docs/case-korea-refining-hormuz.md` tests Korea refining, Hormuz, LNG,
+  California fuel, and China teapot refinery supply-chain paths.
 - `templates/event-brief.md` provides a reusable format for studying one event.
 - `templates/opportunity-thesis.md` provides a reusable format for turning
   propagation findings into a thesis.

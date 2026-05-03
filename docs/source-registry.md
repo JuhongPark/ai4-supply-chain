@@ -34,6 +34,14 @@ collection.
 | [DOE data center electricity demand report](https://www.energy.gov/articles/doe-releases-new-report-evaluating-increase-electricity-demand-data-centers) | Track U.S. data center load growth and policy concern. | Official U.S. energy framing. | AI compute to grid. |
 | [IEA Global EV Outlook batteries](https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries) | Track battery demand, chemistry, and EV-related capacity. | Demand and capacity data. | EVs, batteries, storage. |
 | [IEA Critical Minerals Outlook](https://www.iea.org/reports/global-critical-minerals-outlook-2024/executive-summary) | Track mineral demand and concentration. | Commodity and supply concentration data. | EVs, storage, clean energy. |
+| [EIA 2024 LNG exporter analysis](https://www.eia.gov/todayinenergy/detail.php?id=64844) | Track global LNG exporter rankings and U.S., Australia, and Qatar export levels. | LNG supply structure. | LNG substitution and route risk. |
+| [EIA South Korea Country Analysis Brief](https://www.eia.gov/international/content/analysis/countries_long/South_Korea/south_korea.pdf) | Track Korea's import dependence, refining capacity, crude import sources, and LNG structure. | Country-level energy dependency and capacity. | Korea refining and LNG. |
+| [GS Caltex petroleum business](https://www.gscaltex.com/en/business/oilrefinary) | Track Korean refinery configuration, crude sourcing diversity, and heavy oil upgrading. | Company-level refining flexibility. | Korea refining and byproduct monetization. |
+| [SK Energy overview](https://eng.sk.com/companies/sk-energy) | Track SK Energy refining capacity and value-chain flexibility. | Company-level capacity and operations. | Korea refining. |
+| [SK Innovation VRDS overview](https://skinnonews.com/global/archives/3123) | Track SK Energy's vacuum residue desulfurization and low-sulfur fuel oil capability. | Residue upgrading and sulfur regulation response. | Korea refining and IMO-style product shifts. |
+| [S-OIL RUC/ODC](https://www.s-oil.com/en/energy/RUCODC.aspx) | Track residue upgrading and petrochemical integration. | Residue conversion and product integration. | Korea refining and petrochemicals. |
+| [SK Innovation E&S LNG value chain](https://www.skens.com/en/sk/content/view.do?cate=energy&m1=lngcondition) | Track private LNG upstream, liquefaction, shipping, terminal, and power assets. | LNG route diversity and integrated value chain. | Korea LNG diversification. |
+| [MOTIE 2024 export performance](https://english.motie.go.kr/eng/article/EATCLdfa319ada/2185/view) | Track Korea's major export categories and annual export performance. | Export category value and direction. | Korea petroleum, petrochemical, auto, and semiconductor exports. |
 
 ## Policy And Industrial Strategy
 
@@ -53,6 +61,11 @@ collection.
 | [UNCTAD shipping disruption warning](https://unctad.org/news/unprecedented-shipping-disruptions-raise-risk-global-trade-unctad-warns) | Track maritime disruptions and trade risk. | Trade-route impact. | Red Sea, Suez, Panama, Black Sea. |
 | [UNCTAD canal disruption update](https://unctad.org/news/suez-and-panama-canal-disruptions-threaten-global-trade-and-development) | Track canal disruptions and development impacts. | Route diversion and development risk. | Suez and Panama chokepoints. |
 | [EIA Panama Canal drought](https://www.eia.gov/todayinenergy/detail.php?id=60842) | Track energy shipping effects from canal restrictions. | Freight rate and routing signals. | Panama Canal drought. |
+| [EIA Hormuz oil chokepoint](https://www.eia.gov/todayinenergy/detail.php?id=65504) | Track oil, condensate, and petroleum product flows through Hormuz. | Chokepoint volume and destination data. | Hormuz, Korea refining, Asia crude exposure. |
+| [EIA Hormuz LNG flows](https://www.eia.gov/todayinenergy/detail.php?id=65584) | Track LNG flows through Hormuz, especially Qatar-linked cargoes to Asia. | LNG chokepoint exposure. | Korea LNG and Asian gas markets. |
+| [IEA Strait of Hormuz factsheet](https://www.iea.org/about/oil-security-and-emergency-response/strait-of-hormuz) | Cross-check Hormuz oil transit volumes and bypass constraints. | Chokepoint and oil security data. | Hormuz disruption cases. |
+| [EIA West Coast imports from South Korea](https://www.eia.gov/dnav/pet/PET_MOVE_IMPCP_D_R50_NKS_MBBLPD_A.htm) | Track PADD 5 petroleum product imports from Korea. | Refined-product import volumes. | Korea refining and California/PADD 5 exposure. |
+| [California Energy Commission gasoline price drivers](https://www.energy.ca.gov/what-drives-californias-gasoline-prices) | Track California's isolated fuel market structure and price drivers. | Market structure, refinery, and import lag signals. | California fuel supply. |
 
 ## Geopolitics, Energy, Food, And Defense
 
@@ -64,6 +77,9 @@ collection.
 | [World Bank fertilizer discussion](https://www.worldbank.org/en/news/podcast/2022/07/22/fertilizer-volatility-and-the-food-crisis) | Track fertilizer volatility and food risk. | Farm input and food security signals. | Fertilizer and food propagation. |
 | [U.S. Army artillery production update](https://www.army.mil/article/271572/strengthened_army_industrial_base_doubles_artillery_production) | Track munitions capacity expansion. | Production goals and industrial base constraints. | Ukraine war and artillery production. |
 | [GAO DOD weapon replacement review](https://www.gao.gov/products/gao-24-106649) | Track stockpile replacement funding and supply-chain challenges. | Procurement, obligations, industrial base expansion. | Defense industrial base. |
+| [EIA Iran Country Analysis Brief](https://www.eia.gov/international/content/analysis/countries_long/iran/) | Track Iran crude export destinations and sanctions-related flow patterns. | Iranian crude export and destination estimates. | Sanctioned crude and China teapot refineries. |
+| [EIA China Country Analysis Brief](https://www.eia.gov/international/content/analysis/countries_long/China/) | Track China crude imports, refinery activity, and import-source shifts. | Crude import and refinery-run signals. | China refining and sanctioned crude. |
+| [U.S. Treasury teapot refinery alert](https://home.treasury.gov/news/press-releases/sb0476) | Track sanctions risk tied to Chinese independent refineries and Iranian crude. | Sanctions enforcement and evasion patterns. | Shandong teapot refineries. |
 
 ## Disaster, Cyber, Consumer, And Health Shocks
 
