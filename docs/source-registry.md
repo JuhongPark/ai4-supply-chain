@@ -15,6 +15,25 @@ collection.
   is attractive.
 - Record the publication date and the event date whenever timing matters.
 
+## Consulting And Market Research
+
+| Source | Use | Best signal type | Cases |
+| --- | --- | --- | --- |
+| [McKinsey supply-chain risk survey](https://www.mckinsey.com/capabilities/operations/our-insights/supply-chain-risk-survey-2024) | Track executive views on supply-chain disruptions, planning, digitization, and risk management. | Resilience posture and management practice. | Supply-chain resilience framework. |
+| [McKinsey LNG buyers survey](https://www.mckinsey.com/industries/oil-and-gas/our-insights/2025-lng-buyers-survey-strategy-in-a-changing-energy-market) | Track buyer priorities for LNG contracts, diversification, and flexibility. | LNG procurement strategy. | Korea LNG and global gas. |
+| [Bain reshoring and near-shoring survey](https://www.bain.com/about/media-center/press-releases/2024/businesses-accelerate-reshoring-and-near-shoring-amid-heightened-geopolitical-uncertainties-and-rising-costs-bain--company-finds/) | Track reshoring, near-shoring, and split-shoring behavior. | Supply-chain localization and elasticity. | Geopolitical supply-chain shifts. |
+| [Bain Supply Chain Resiliency Index](https://www.bain.com/consulting-services/operations/supply-chain/supply-chain-resiliency-index/) | Assess operational and macro supply-chain vulnerabilities. | Resilience scoring method. | Scoring model and dashboards. |
+| [BCG future of refiners](https://www.bcg.com/publications/2025/future-of-refiners-dictated-by-costs-and-margins) | Track cost, margin, capacity, and product-mix pressure in refining. | Refining margin and capacity structure. | Korea refining and product mix. |
+| [BCG digital twins for supply chains](https://www.bcg.com/publications/2024/using-digital-twins-to-manage-complex-supply-chains) | Ground scenario simulation and supply-chain visibility. | Digital twin and control-tower capability. | Dashboard design. |
+| [Deloitte oil and gas outlook](https://www.deloitte.com/us/en/insights/industry/oil-and-gas/oil-and-gas-industry-outlook-2025.html) | Track downstream value-chain optimization, capital discipline, LNG, and feedstock issues. | Strategic trend and operating model. | Oil, gas, refining. |
+| [PwC future of LNG](https://www.pwc.com/us/en/industries/energy-utilities-resources/library/future-of-lng.html) | Track global LNG market liquidity, contract flexibility, and risk management. | LNG contract and pricing structure. | Korea LNG and Hormuz. |
+| [EY trade challenges in oil, gas, and chemicals](https://www.ey.com/en_us/insights/oil-gas/trade-challenges-in-oil-gas-and-chemicals) | Track tariffs, trade policy, commodities, raw materials, and refining cost structure. | Trade and landed-cost risk. | Energy trade policy. |
+| [KPMG top geopolitical risks for energy](https://kpmg.com/xx/en/our-insights/risk-and-regulation/top-risks-forecast/energy.html) | Track geopolitical, regulatory, infrastructure, cyber, climate, and workforce risks. | Board-level geopolitical risk framing. | Energy and chemicals. |
+| [Kearney resilient supply chains](https://www.kearney.com/service/operations-performance/resilient-supply-chains) | Track resilience frameworks and preparedness gaps. | Resilience framework. | Method validation. |
+| [Gartner geopolitically elastic supply chains](https://www.gartner.com/en/newsroom/press-releases/2024-09-04-gartner-says-chief-supply-chain-officers-must-design-geopolitically-elastic-supply-chains) | Track supply-chain elasticity across geopolitical blocs. | Geopolitical supply flexibility. | Global sourcing and routing. |
+| [Wood Mackenzie LNG outlook reports](https://www.woodmac.com/store/outlook/lng-outlook/) | Track LNG fundamentals, shipping, supply, demand, and disruptive trends. | LNG market research. | Hormuz and Northeast Asia LNG. |
+| [S&P Global LNG near-term outlook](https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/03/middle-east-war-disrupts-global-lng-near-term-outlook) | Track LNG chokepoint disruption and regional price response. | Near-term LNG balance and regional spreads. | Hormuz and LNG disruption. |
+
 ## Method And Network Data
 
 | Source | Use | Best signal type | Cases |
